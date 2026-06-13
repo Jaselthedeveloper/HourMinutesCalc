@@ -1,0 +1,42 @@
+Step 1: Open Git Bash or Command Prompt
+Navigate to your project folder on your PC.
+
+The quickest way: Open your project folder in Windows Explorer, right-click an empty space inside the folder, and select Git Bash Here (or "Open in Terminal").
+
+Alternatively, open standard Command Prompt (cmd) and use the change directory command:
+
+Bash
+cd path\to\your\project-folder
+Step 2: Initialize Git in your local folder
+Turn your ordinary folder into a local Git repository by running:
+
+Bash
+git init
+Step 3: Stage and Commit your files
+Now, you need to tell Git to track your files and save a snapshot of them locally.
+
+Add all files in the folder to the staging area:
+
+Bash
+git add .
+Commit the files with a message describing what this is:
+
+Bash
+git commit -m "Initial commit"
+Step 4: Rename your default branch (Recommended)
+GitHub uses main as the default branch name, while older local Git installations might still default to master. Ensure you are on main by running:
+
+Bash
+git branch -M main
+Step 5: Link your local folder to GitHub
+Go to your GitHub repository page in your browser. Copy the Repository URL (it will look like https://github.com/your-username/your-repo-name.git).
+
+In your terminal, link your local repository to GitHub by running this command (replace the URL with yours):
+
+Bash
+git remote add origin https://github.com/your-username/your-repo-name.git
+Step 6: Push your code to GitHub
+Finally, push your local files up to the cloud:
+
+Bash
+git push -u origin main
